@@ -1,4 +1,4 @@
-:HL["/vip-apple-demo/_next/static/chunks/25venza2w3tn2.css","style"]
+:HL["/vip-apple-demo/_next/static/chunks/3w4itfrx4x8-z.css","style"]
 :HL["/vip-apple-demo/_next/static/media/c303f42c55c28d95-s.p.1ju621vqyf8ny.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"rReTeCtOd9QZeIbErDNEm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ooO7C5H5uIy3l1UuZmc_G","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
